@@ -1,0 +1,25 @@
+HADOOP REDUCER OUTPUT
+amounts          1
+analysis         1
+analyze          1
+big              4
+changing         1
+data             7
+hadoop           2
+helps            1
+important        1
+large            1
+organizations    1
+processes        1
+processing       1
+used             1
+world            1
+
+TOP 5 FREQUENT WORDS
+data             7
+big              4
+hadoop           2
+amounts          1
+analysis         1
+
+Ties are sorted alphabetically by the Python script.

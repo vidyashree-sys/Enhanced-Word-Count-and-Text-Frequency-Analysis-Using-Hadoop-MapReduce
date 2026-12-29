@@ -1,0 +1,5 @@
+Big data is changing the world.
+Hadoop is used for big data processing.
+Big data helps organizations analyze data.
+Hadoop processes large amounts of data.
+Data analysis is important in big data.
